@@ -255,8 +255,3 @@ Sports Analytics | Data Analysis | Python
 LinkedIn: [https://www.linkedin.com/in/vintiw6/](https://www.linkedin.com/in/vintiw6/)
 
 ---
-
-
-
-If you want, I can also create a **more advanced, recruiter-level README with badges, preview banner, and portfolio-grade formatting** (recommended for internships).
-```
