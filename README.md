@@ -1,8 +1,4 @@
-Here is a **professional, GitHub-ready `README.md` file** for your EPL 2023/24 analysis project. It is structured to look like a strong data analytics portfolio project, which will help in internships and recruiter review.
 
----
-
-```markdown
 # English Premier League 2023/24 – Data Analysis Project
 
 ## Overview
@@ -260,13 +256,7 @@ LinkedIn: [https://www.linkedin.com/in/vintiw6/](https://www.linkedin.com/in/vin
 
 ---
 
-## License
 
-This project is open-source and available under the MIT License.
-
-```
-
----
 
 If you want, I can also create a **more advanced, recruiter-level README with badges, preview banner, and portfolio-grade formatting** (recommended for internships).
 ```
